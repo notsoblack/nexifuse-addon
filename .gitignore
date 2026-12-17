@@ -1,0 +1,7 @@
+# Add-on private storage (created by the Dev corner on first load)
+data/
+
+# Editor / OS noise
+.DS_Store
+*.log
+node_modules/
